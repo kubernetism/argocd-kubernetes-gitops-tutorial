@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/Maliksaad69/argocd-kubernetes-gitops-tutorial.git
+    repoURL: https://github.com/kubernetism/argocd-kubernetes-gitops-tutorial.git
     targetRevision: HEAD
     path: helm/grade-submission
     helm:
